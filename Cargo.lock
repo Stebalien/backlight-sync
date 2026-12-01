@@ -636,9 +636,9 @@ dependencies = [
 
 [[package]]
 name = "tokio-udev"
-version = "0.10.0"
+version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d239a184f334141ead9fce462203705d199d053a63d00e25c8caf4e717149233"
+checksum = "3dbe0d4f4d5f5e384a118d87d5681a1d7e9b18dd1de7018da39f9f6497e0020a"
 dependencies = [
  "futures-core",
  "tokio",
